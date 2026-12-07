@@ -1,6 +1,6 @@
-# Testing report — KTM EduTech Timeline Generator 1.0.0
+# Testing report — KTM EduTech Timeline Generator 1.1.0
 
-**Result: 98/98 automated checks passed.** No JavaScript errors were thrown in the editor or in exported files.
+**Result: 98/98 automated checks passed** (rerun on 2026-12-08 for the v1.1.0 brand-token migration; first run for 1.0.0). Release 1.1.0 was also compared with 1.0.0 in headless Chrome at 390, 768, 1024, 1280, 1440 and 1920 px: no horizontal overflow and no console errors at any width, and pixel-identical editor layout at 390–1280 px. At 1440 px and wider only the brand area is wider, because of the full wordmark. No JavaScript errors were thrown in the editor or in exported files.
 
 **Environment:** headless Google Chrome (Playwright), served from a local HTTP server. The sandbox could not reach CDNs, so tests served local copies of Font Awesome 6.5.2 and html2canvas 1.4.1 at the CDN addresses and stubbed Google Fonts (fallback fonts appear in screenshots). Accessibility was scanned with axe-core 4.10.2 using the WCAG 2.0/2.1 A and AA rule sets.
 

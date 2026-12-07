@@ -239,7 +239,7 @@
   }
 
   /* ---------- categories ---------- */
-  var CAT_COLORS = ['#232450', '#2563EB', '#16A34A', '#EE6C4D', '#9333EA', '#C9A227', '#0891B2', '#DB2777'];
+  var CAT_COLORS = ['#1C2B42', '#2563EB', '#16A34A', '#EE6C4D', '#9333EA', '#C9A227', '#0891B2', '#DB2777'];
   function renderCats() {
     var cats = P().categories, box = $('#catList');
     box.innerHTML = cats.map(function (c) {

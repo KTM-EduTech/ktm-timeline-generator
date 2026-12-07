@@ -9,16 +9,16 @@
     return {
       typography: {
         family: 'Poppins', baseSize: 16,
-        heading: { family: 'inherit', size: 34, weight: 700, color: '#232450', lineHeight: 1.2, align: 'center' },
-        title: { family: 'inherit', size: 19, weight: 600, color: '#232450', lineHeight: 1.3, align: 'left' },
-        date: { family: 'inherit', size: 13, weight: 600, color: '#232450', lineHeight: 1.4, align: 'left', transform: 'none' },
-        description: { family: 'inherit', size: 15, weight: 400, color: '#4A4D6A', lineHeight: 1.6, align: 'left' }
+        heading: { family: 'inherit', size: 34, weight: 700, color: '#1C2B42', lineHeight: 1.2, align: 'center' },
+        title: { family: 'inherit', size: 19, weight: 600, color: '#1C2B42', lineHeight: 1.3, align: 'left' },
+        date: { family: 'inherit', size: 13, weight: 600, color: '#1C2B42', lineHeight: 1.4, align: 'left', transform: 'none' },
+        description: { family: 'inherit', size: 15, weight: 400, color: '#526074', lineHeight: 1.6, align: 'left' }
       },
       colors: {
-        bgType: 'solid', background: '#F8F9FB', gradFrom: '#F8F9FB', gradTo: '#E8EAF6', gradAngle: 180,
-        line: '#232450', marker: '#FEDC69', markerIcon: '#232450', markerBorder: '#232450',
-        cardBg: '#FFFFFF', cardOpacity: 100, border: '#E3E5EE', dateBg: '#FEDC69',
-        accent: '#232450', highlight: '#FEDC69', progress: '#232450', focus: '#232450'
+        bgType: 'solid', background: '#F8F9FB', gradFrom: '#F8F9FB', gradTo: '#EEF1F6', gradAngle: 180,
+        line: '#1C2B42', marker: '#1C2B42', markerIcon: '#C9A227', markerBorder: '#B08B26',
+        cardBg: '#FFFFFF', cardOpacity: 100, border: '#DCE2EC', dateBg: '#EEF1F6',
+        accent: '#1C2B42', highlight: '#C9A227', progress: '#1C2B42', focus: '#B08B26'
       },
       structure: {
         lineWidth: 3, lineStyle: 'solid', markerShape: 'circle', markerSize: 40, markerBorderWidth: 2,
@@ -166,7 +166,7 @@
     var def = defaultProject();
     var cats = Array.isArray(raw.categories) ? raw.categories.slice(0, 50).map(function (c) {
       c = c && typeof c === 'object' ? c : {};
-      return { id: cleanId(c.id, 'cat'), name: str(c.name, 'Category', 60) || 'Category', color: (typeof c.color === 'string' && COLOR_RE.test(c.color)) ? c.color : '#232450' };
+      return { id: cleanId(c.id, 'cat'), name: str(c.name, 'Category', 60) || 'Category', color: (typeof c.color === 'string' && COLOR_RE.test(c.color)) ? c.color : '#1C2B42' };
     }) : [];
     var catIds = cats.map(function (c) { return c.id; });
     var events = Array.isArray(raw.events) ? raw.events.slice(0, 1000).map(function (e) { return normEvent(e, catIds); }) : [];

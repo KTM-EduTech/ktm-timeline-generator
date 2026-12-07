@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0, '/home/claude/ktm-timeline/tests')
+import sys; sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from harness import *
 errs=[]
 with sync_playwright() as p:

@@ -243,7 +243,7 @@
 
   /* ---------- Help ---------- */
   function openHelp() {
-    var body = U.h('<div class="help"><div class="help-brand"><img src="https://ik.imagekit.io/ktmedutech/KYDMASONG%20NET/Logo/Signature%20Gold%20(blackbg).png?updatedAt=1794056394378" alt="Kyd Masong signature logo" width="220" height="80" onerror="this.remove()"><div><b>KTM EduTech Timeline Generator</b><span>Version ' + window.KTMTimeline.version + '</span></div></div>' +
+    var body = U.h('<div class="help"><div class="help-brand"><img class="brand-logo-pure" src="https://ik.imagekit.io/ktmedutech/KTM%20EduTech%20Images/KTM%20Gold%20Logo.png?updatedAt=1775067357823" alt="KTM EduTech logo" width="56" height="56" onerror="this.remove()"><div><b>KTM EduTech Timeline Generator</b><span>Version ' + window.KTMTimeline.version + '</span></div></div>' +
       '<h3>Quick start</h3><ol><li>Add or edit events on the left (click an event to open it).</li><li>Pick a layout and style on the right. The preview in the middle updates instantly.</li><li>Use <b>Export</b> to download a standalone HTML page, a PNG image or a project file, and to get Google Sites embed code.</li></ol>' +
       '<h3>Saving</h3><p>Work saves automatically in this browser. It is <b>not</b> synced to the cloud or other devices — export a JSON project file to back up, move or share a project.</p>' +
       '<h3>Keyboard shortcuts</h3><ul class="kbd-list"><li><kbd>Ctrl</kbd>+<kbd>Z</kbd> Undo</li><li><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd> or <kbd>Ctrl</kbd>+<kbd>Y</kbd> Redo</li><li><kbd>Alt</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd> on an event: move it</li><li><kbd>Ctrl</kbd>+<kbd>S</kbd> Save now</li><li><kbd>Ctrl</kbd>+<kbd>E</kbd> Export</li></ul>' +

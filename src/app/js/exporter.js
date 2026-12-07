@@ -20,7 +20,7 @@
   }
   function pageCss(P, mode) {
     var c = 'html,body{margin:0;padding:0}body{background:' + bgSolid(P.design) + ';min-height:100vh}#ktm-timeline{min-height:100vh}';
-    if (mode === 'preview') c += '.ktm-tl__card{cursor:pointer}.ktm-tl__item.is-editing>.ktm-tl__card,.ktm-tl__item.is-editing .ktm-tl__card{outline:3px dashed #E9B800;outline-offset:4px}';
+    if (mode === 'preview') c += '.ktm-tl__card{cursor:pointer}.ktm-tl__item.is-editing>.ktm-tl__card,.ktm-tl__item.is-editing .ktm-tl__card{outline:3px dashed #B08B26;outline-offset:4px}';
     return c;
   }
   function staticMain(P, id) {
@@ -78,7 +78,7 @@
   /* Google Sites iframe code */
   function iframeCode(o) {
     var url = String(o.url || '').trim(), style = [];
-    if (!o.border) style.push('border:0'); else style.push('border:' + (o.borderWidth || 1) + 'px solid ' + (o.borderColor || '#E3E5EE'));
+    if (!o.border) style.push('border:0'); else style.push('border:' + (o.borderWidth || 1) + 'px solid ' + (o.borderColor || '#DCE2EC'));
     if (o.radius) style.push('border-radius:' + o.radius + 'px');
     style.push('max-width:100%');
     return '<iframe\n  src="' + esc(url || 'https://your-hosted-timeline.example/timeline.html') + '"\n  width="' + (o.fullWidth ? '100%' : (o.width || 960)) + '"\n  height="' + (o.height || 800) + '"\n  style="' + style.join(';') + ';"\n' +

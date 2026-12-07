@@ -2,7 +2,7 @@
 
 A browser-based studio for building interactive, responsive timelines without writing code. You get six layouts, full visual control, and exports to standalone HTML, Google Sites embed code, HTML/CSS source, PNG and JSON.
 
-**Product owner:** Kyd Tantano Masong · **Brand:** KTM EduTech · **Version:** 1.0.0
+**Product owner:** Kyd Tantano Masong · **Brand:** KTM EduTech · **Version:** 1.1.0 · **Design system:** KTM EduTech Design System v1.0.0
 
 ---
 
@@ -139,3 +139,14 @@ tests/                     Playwright test scripts + screenshots
 
 ## Deployment
 Hosted on Vercel (team: ktm-edutech's projects). `vercel.json` serves `dist/` as a static site with no build step; every push to `main` redeploys.
+
+## Changelog
+
+### 1.1.0 — 2026-12-08 · Brand-token migration (KTM EduTech Design System v1.0.0)
+Visual change only. No logic, data, workflow or layout changes.
+- **Editor UI** (`src/app/app.css`): the legacy palette (`#232450` navy, `#FEDC69` gold and the related neutrals) is replaced with v1.0 tokens. Light: `#1C2B42` primary, `#F8F9FB` canvas, `#EEF1F6` neutral, `#526074` secondary text, `#DCE2EC` border, `#B08B26` gold accent. Dark: `#1C2B42` canvas, `#233552` surface, `#162235` neutral, `#F1F5F9` / `#9FB0C7` text, `#2F4568` border, `#C9A227` gold. Gold fills now follow the v1.0 gold rules: the Export button, count badge and tags use borders instead; the dark-theme primary button is `#E2E8F0`.
+- **Default timeline design and "KTM Navy & Gold" preset**: navy `#1C2B42` line, markers and text, with gold `#C9A227` icons and highlight, a `#B08B26` marker ring and focus colour, and neutral `#EEF1F6` date pills. **"Dark Professional"** now uses the v1.0 dark palette. Other presets are unchanged. Projects saved in a browser keep their own colours until a preset is applied again.
+- **Logos** use the v1.0 ImageKit assets: the 3D favicon (also the apple-touch-icon), the primary wordmark in the top bar at 1400 px and wider (with the compact 3D mark below that, so laptop, tablet and phone layouts are unchanged), and the gold app logo in Help. Hide-on-error handling is unchanged.
+- **Accessibility fix**: automatic text colour on accent, highlight and progress colours now picks whichever of navy or white has higher contrast. This fixes white-on-gold badges that failed WCAG AA.
+- `<meta name="ktm-design-system" content="1.0.0">` added. Runtime version bumped to 1.1.0.
+

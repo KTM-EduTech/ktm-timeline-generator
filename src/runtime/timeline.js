@@ -1,7 +1,7 @@
 /*! KTM EduTech Timeline runtime v1.0.0 — renders a KTM timeline project. No dependencies (Font Awesome optional, for event icons). */
 (function (w) {
   'use strict';
-  var RT_VERSION = '1.0.0';
+  var RT_VERSION = '1.1.0';
   var doc = w.document;
 
   /* ---------- utilities ---------- */
@@ -35,7 +35,7 @@
     var v = c.map(function (x) { x /= 255; return x <= 0.03928 ? x / 12.92 : Math.pow((x + 0.055) / 1.055, 2.4); });
     return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2];
   }
-  function inkFor(h) { return lum(h) > 0.4 ? '#14152e' : '#ffffff'; }
+  function inkFor(h) { var L = lum(h), dark = (L + 0.05) / (0.0234 + 0.05), light = 1.05 / (L + 0.05); return dark >= light ? '#1C2B42' : '#ffffff'; }
 
   /* ---------- fonts ---------- */
   var FONTS = {

@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0, '/home/claude/ktm-timeline/tests')
+import sys; sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from harness import *
 with sync_playwright() as p:
     b, ctx = launch(p, viewport={'width':1440,'height':900})

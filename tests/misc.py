@@ -1,4 +1,4 @@
-import sys, json; sys.path.insert(0, '/home/claude/ktm-timeline/tests')
+import sys, json; sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from harness import *
 R=[]
 def check(n, ok, info=''):

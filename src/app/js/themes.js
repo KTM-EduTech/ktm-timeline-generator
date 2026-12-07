@@ -3,9 +3,9 @@
   'use strict';
   function T(o) { return o; }
   var P = [
-    { id: 'ktm', name: 'KTM Navy & Gold', swatch: ['#F8F9FB', '#232450', '#FEDC69'], design: T({
-      typography: { family: 'Poppins', heading: { family: 'inherit', color: '#232450' }, title: { family: 'inherit', color: '#232450' }, date: { family: 'inherit', color: '#232450', transform: 'none' }, description: { family: 'inherit', color: '#4A4D6A' } },
-      colors: { bgType: 'solid', background: '#F8F9FB', line: '#232450', marker: '#FEDC69', markerIcon: '#232450', markerBorder: '#232450', cardBg: '#FFFFFF', cardOpacity: 100, border: '#E3E5EE', dateBg: '#FEDC69', accent: '#232450', highlight: '#FEDC69', progress: '#232450', focus: '#232450' },
+    { id: 'ktm', name: 'KTM Navy & Gold', swatch: ['#F8F9FB', '#1C2B42', '#B08B26'], design: T({
+      typography: { family: 'Poppins', heading: { family: 'inherit', color: '#1C2B42' }, title: { family: 'inherit', color: '#1C2B42' }, date: { family: 'inherit', color: '#1C2B42', transform: 'none' }, description: { family: 'inherit', color: '#526074' } },
+      colors: { bgType: 'solid', background: '#F8F9FB', line: '#1C2B42', marker: '#1C2B42', markerIcon: '#C9A227', markerBorder: '#B08B26', cardBg: '#FFFFFF', cardOpacity: 100, border: '#DCE2EC', dateBg: '#EEF1F6', accent: '#1C2B42', highlight: '#C9A227', progress: '#1C2B42', focus: '#B08B26' },
       structure: { markerShape: 'circle', dateStyle: 'pill', markerBorderWidth: 2 }, cards: { radius: 14, shadow: 'md', borderWidth: 1 } }) },
     { id: 'minimal', name: 'Minimal White', swatch: ['#FFFFFF', '#111827', '#D1D5DB'], design: T({
       typography: { family: 'Inter', heading: { family: 'inherit', color: '#111827' }, title: { family: 'inherit', color: '#111827' }, date: { family: 'inherit', color: '#6B7280', transform: 'uppercase' }, description: { family: 'inherit', color: '#4B5563' } },
@@ -23,9 +23,9 @@
       typography: { family: 'Fredoka', heading: { family: 'inherit', color: '#293241' }, title: { family: 'inherit', color: '#293241' }, date: { family: 'inherit', color: '#10263B', transform: 'none' }, description: { family: 'inherit', color: '#465263' } },
       colors: { bgType: 'solid', background: '#FFFDF5', line: '#3D5A80', marker: '#EE6C4D', markerIcon: '#FFFFFF', markerBorder: '#FFFFFF', cardBg: '#FFFFFF', cardOpacity: 100, border: '#FFE1A8', dateBg: '#98C1D9', accent: '#C2412A', highlight: '#F4D35E', progress: '#EE6C4D', focus: '#3D5A80' },
       structure: { markerShape: 'circle', dateStyle: 'pill', markerBorderWidth: 3 }, cards: { radius: 18, shadow: 'md', borderWidth: 2, categoryAccent: true } }) },
-    { id: 'dark', name: 'Dark Professional', swatch: ['#0F1220', '#181C2F', '#FEDC69'], design: T({
-      typography: { family: 'Inter', heading: { family: 'inherit', color: '#FFFFFF' }, title: { family: 'inherit', color: '#F4F5FA' }, date: { family: 'inherit', color: '#FEDC69', transform: 'none' }, description: { family: 'inherit', color: '#B8BCD6' } },
-      colors: { bgType: 'solid', background: '#0F1220', line: '#3A3F63', marker: '#FEDC69', markerIcon: '#0F1220', markerBorder: '#0F1220', cardBg: '#181C2F', cardOpacity: 100, border: '#2A2F4A', dateBg: '#262B47', accent: '#FEDC69', highlight: '#FEDC69', progress: '#FEDC69', focus: '#FEDC69' },
+    { id: 'dark', name: 'Dark Professional', swatch: ['#1C2B42', '#233552', '#C9A227'], design: T({
+      typography: { family: 'Inter', heading: { family: 'inherit', color: '#F1F5F9' }, title: { family: 'inherit', color: '#F1F5F9' }, date: { family: 'inherit', color: '#C9A227', transform: 'none' }, description: { family: 'inherit', color: '#9FB0C7' } },
+      colors: { bgType: 'solid', background: '#1C2B42', line: '#2F4568', marker: '#C9A227', markerIcon: '#1C2B42', markerBorder: '#1C2B42', cardBg: '#233552', cardOpacity: 100, border: '#2F4568', dateBg: '#162235', accent: '#C9A227', highlight: '#C9A227', progress: '#C9A227', focus: '#C9A227' },
       structure: { markerShape: 'circle', dateStyle: 'pill', markerBorderWidth: 2 }, cards: { radius: 12, shadow: 'lg', borderWidth: 1 } }) },
     { id: 'historical', name: 'Warm Historical', swatch: ['#F6EFE3', '#8C5A3C', '#C9A227'], design: T({
       typography: { family: 'Lora', heading: { family: 'Playfair Display', color: '#3E2A1E' }, title: { family: 'Playfair Display', color: '#3E2A1E' }, date: { family: 'inherit', color: '#8C5A3C', transform: 'uppercase' }, description: { family: 'inherit', color: '#5E4A3A' } },

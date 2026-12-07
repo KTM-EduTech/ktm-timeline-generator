@@ -83,7 +83,7 @@
       ] },
     { id: 'science', name: 'Scientific Discoveries', icon: 'fa-solid fa-flask', theme: 'dark', layout: 'horizontal',
       meta: { title: 'Great Scientific Discoveries', subtitle: 'Ideas that changed how we understand the universe' },
-      categories: [['phys', 'Physics', '#FEDC69'], ['bio', 'Biology & medicine', '#4ADE80'], ['chem', 'Chemistry', '#60A5FA']],
+      categories: [['phys', 'Physics', '#C9A227'], ['bio', 'Biology & medicine', '#4ADE80'], ['chem', 'Chemistry', '#60A5FA']],
       events: [
         Y(1687, 'Newton\'s laws of motion and gravitation', 'Isaac Newton publishes the Principia, describing motion and universal gravitation.', 'fa-solid fa-apple-whole', 'phys', true),
         Y(1859, 'Theory of evolution by natural selection', 'Charles Darwin publishes On the Origin of Species.', 'fa-solid fa-dna', 'bio'),

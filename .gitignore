@@ -3,3 +3,10 @@ __pycache__/
 *.pyc
 .DS_Store
 .vercel
+tests/bad*.json
+tests/evil.json
+tests/export.html
+tests/source.zip
+tests/source/
+dist/t/
+tools/node_modules

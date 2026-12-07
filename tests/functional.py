@@ -1,4 +1,4 @@
-import sys, json, time; sys.path.insert(0, '/home/claude/ktm-timeline/tests')
+import sys, json, time; sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from harness import *
 R = []
 def check(name, ok, info=''):
@@ -102,7 +102,7 @@ with sync_playwright() as p:
     pg.click('.ds-head[aria-controls=ds-type]')
     # reset section
     pg.click('[data-reset=colors]'); pg.wait_for_timeout(200)
-    check('reset section', pg.evaluate('KTM.app.P().design.colors.line') == '#232450')
+    check('reset section', pg.evaluate('KTM.app.P().design.colors.line') == '#1C2B42')
     # responsive preview
     pg.click('[data-device=mobile]'); pg.wait_for_timeout(500)
     check('mobile preview narrow class', fr.locator('#ktm-timeline.is-narrow').count()==1)
@@ -175,7 +175,7 @@ with sync_playwright() as p:
     with pg.expect_file_chooser() as fc: pg.click('#btnImport')
     fc.value.set_files(bad3); pg.wait_for_timeout(700)
     ev = pg.evaluate('KTM.app.P().events[0]')
-    check('malicious import sanitised', ev['link']['url']=='' and ev['image']['url']=='' and ev['icon']=='' and pg.evaluate('KTM.app.P().design.colors.line')=='#232450')
+    check('malicious import sanitised', ev['link']['url']=='' and ev['image']['url']=='' and ev['icon']=='' and pg.evaluate('KTM.app.P().design.colors.line')=='#1C2B42')
     check('no script elements injected in preview', fr.locator('#ktm-timeline script, #ktm-timeline img[onerror]').count()==0)
     evhtml = pg.evaluate("KTM.exporter.buildDocument(KTM.app.P(),{mode:'export'})")
     check('export escapes </script> in data', evhtml.count('<script>alert') == 0)
