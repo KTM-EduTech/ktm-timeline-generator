@@ -136,3 +136,6 @@ tests/                     Playwright test scripts + screenshots
 - **Audio** supports direct links to audio files (MP3/OGG/WAV), not streaming-service pages. **Video** supports YouTube only.
 - **Two tabs editing the same project:** the newest save wins, and a warning appears.
 - **Testing scope:** automated tests ran in headless Chromium. Safari and Firefox, and a real Google Sites page, have not been tested yet; see TESTING.md.
+
+## Deployment
+Hosted on Vercel (team: ktm-edutech's projects). `vercel.json` serves `dist/` as a static site with no build step; every push to `main` redeploys.
